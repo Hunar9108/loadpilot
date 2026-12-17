@@ -1,0 +1,10 @@
+{
+  "name": "load-balancer-alias",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node ../backend/server.js",
+    "test": "node --test ../tests/*.test.js"
+  }
+}
+

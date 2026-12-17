@@ -1,0 +1,7 @@
+node_modules/
+frontend/node_modules/
+.history/
+.DS_Store
+**/.DS_Store
+.env
+*.log

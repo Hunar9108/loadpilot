@@ -1,0 +1,29 @@
+{
+  "name": "loadpilot",
+  "version": "1.0.0",
+  "description": "LoadPilot - High-Performance Layer-7 MVC Load Balancer & Dashboard",
+  "type": "module",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "node --test tests/*.test.js",
+    "load-test": "node backend/simulation/trafficGenerator.js",
+    "standalone": "STANDALONE=true node backend/server.js"
+  },
+  "keywords": [
+    "loadpilot",
+    "load-balancer",
+    "reverse-proxy",
+    "layer-7",
+    "circuit-breaker",
+    "rate-limiter",
+    "mvc"
+  ],
+  "author": "College Student Portfolio",
+  "license": "MIT",
+  "dependencies": {
+    "mongoose": "^9.13.6"
+  }
+}
